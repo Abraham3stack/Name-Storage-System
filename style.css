@@ -1,0 +1,33 @@
+* {
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  background-color: #196abcc6;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.buttons {
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+button {
+  padding: 8px 12px;
+  padding-left: 20px;
+}
+
+ul {
+  text-align: left;
+  padding-left: 20px;
+}
